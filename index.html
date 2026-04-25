@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tuff PFP Identity System</title>
+
+<style>
+:root {
+    --bg: #050507;
+    --surface: #0d0f14;
+    --primary: #00ff9d;
+    --accent: #ff003c;
+    --text: #e6e6e6;
+    --muted: #8a8f98;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: radial-gradient(circle at top, #0a0f1a, var(--bg));
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background: rgba(13, 15, 20, 0.8);
+    border-bottom: 1px solid #1a1f2a;
+    backdrop-filter: blur(10px);
+}
+
+.nav h2 {
+    color: var(--primary);
+    letter-spacing: 1px;
+}
+
+.nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.nav a:hover {
+    color: var(--accent);
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 130px 20px 90px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    letter-spacing: 2px;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: var(--muted);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* SECTIONS */
+.section {
+    max-width: 950px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+.section h2 {
+    color: var(--primary);
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section p {
+    color: var(--text);
+    margin-bottom: 14px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: linear-gradient(145deg, #0d0f14, #0a0c11);
+    border: 1px solid #1a1f2a;
+    padding: 22px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+}
+
+.card h3 {
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 35px;
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-top: 1px solid #1a1f2a;
+    margin-top: 40px;
+}
+
+a {
+    color: var(--primary);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="nav">
+    <h2>TUFF PFP</h2>
+    <div>
+        <a href="#intro">Intro</a>
+        <a href="#edge">Edge</a>
+        <a href="#build">Build</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Tuff Identity</h1>
+    <p>A profile picture system built for bold presence, sharp contrast, and unmistakable identity.</p>
+</section>
+
+<!-- INTRO -->
+<section class="section" id="intro">
+    <h2>Identity With Attitude</h2>
+
+    <p>
+        In modern digital spaces, a profile picture is no longer decoration—it is positioning.
+        It defines how others perceive your presence before a single word is read.
+    </p>
+
+    <p>
+        A strong aesthetic like
+        <a href="https://tuffpfp.com/coquette-pfp/">Coquette PFP</a>
+        shows how identity styles can shift emotional tone—but TUFF PFP goes in the opposite direction: sharper, louder, and more dominant.
+    </p>
+
+    <p>
+        This style focuses on visual impact, not softness. It is designed for profiles that want to stand out instantly in crowded feeds.
+    </p>
+</section>
+
+<!-- EDGE -->
+<section class="section" id="edge">
+    <h2>What Makes It Tuff</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>High Contrast Identity</h3>
+            <p>
+                Deep blacks with neon highlights create instant visual separation from normal profile aesthetics.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Sharp Composition</h3>
+            <p>
+                Every element is reduced to essentials—no clutter, no noise, only focus and impact.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Energy Driven Design</h3>
+            <p>
+                The visual tone feels aggressive, fast, and intentional—built to grab attention immediately.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- BUILD -->
+<section class="section" id="build">
+    <h2>Building a TUFF Profile</h2>
+
+    <p>
+        Start with a strong focal subject. Avoid soft or overly decorative visuals—this style depends on clarity and attitude.
+    </p>
+
+    <p>
+        Use dark backgrounds with controlled neon accents. Green, red, or electric blue tones work best for contrast-heavy identity.
+    </p>
+
+    <p>
+        Keep edits minimal but precise. Every adjustment should increase presence, not complexity.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+    © 2026 TUFF PFP System — Built for bold digital identity.
+</div>
+
+</body>
+</html>
